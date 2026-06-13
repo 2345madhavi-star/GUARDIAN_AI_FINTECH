@@ -1,0 +1,6 @@
+{
+  "name": "Paytm Guardian AI Dashboard",
+  "description": "Intelligent Fraud Detection, Explainable AI (XAI) insights, and ML Model Performance Ranking System for Paytm transactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
